@@ -1,3 +1,5 @@
+
+![informatique](https://user-images.githubusercontent.com/112639464/214148050-e60ad410-4170-44bb-b3c9-1452c5d4b420.jpg)
 ![Informatique](Informatique.jpg) <!DOCTYPE html>
 <html>
 <head>
