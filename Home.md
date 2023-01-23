@@ -1,5 +1,5 @@
 
-)
+
  <!DOCTYPE html>
 <html>
 <head>
@@ -13,6 +13,138 @@
    <link rel="stylesheet" href="style.css"/>
       </head>
  <body >
+body{
+  font: 13px/1.5 Arial, Helvetica,sans-serif;
+  padding:0;
+  margin:0;
+  background-color:#35424a;
+}
+
+/* Global */
+.container{
+  width:80%;
+  margin: auto;
+  overflow:hidden;
+}
+
+ul{
+  margin:0;
+  padding:0;#4077ff
+}
+
+/* Header **/
+header{
+  background:#35424a;
+  color:#ffffff;
+  padding-top:30px;
+  min-height:70px;
+  border-bottom:#e8491d 3px solid;
+}
+
+header a{
+  color:burlywood;
+  text-decoration:none;
+  text-transform: uppercase;
+  font-size:16px;
+}
+
+header li{
+  float:left;
+  display:inline;
+  padding: 0 20px 0 20px;
+}
+
+header #branding{
+  float:left;
+}
+
+header #branding h1{
+  margin:0;
+}
+
+header nav{
+  float:right;
+  margin-top:10px;
+}
+
+header .highlight, header .current a{
+  color:#e8491d;
+  font-weight:bold;
+}
+
+header a:hover{
+  color:#cccc00;
+  font-weight:bold;
+}
+
+
+#informatique{
+  min-height:100px;
+  background:url('informatique.jpg') no-repeat;
+  background-position: center;
+  background-size: cover;
+  text-align:center;
+  color:#ffffff;
+}
+
+#informatique h1{
+  margin-top:100px;
+  font-size:48px;
+  margin-bottom:10px;
+}
+
+#informatique p{
+  font-size:20px;
+}
+aside#sidebar .quote input, aside#sidebar .quote textarea{
+  width:90%;
+  padding:5px;
+}
+
+article#main-col{
+  float:left;
+  width:65%;
+}
+
+
+ul#LES ÉVÉNEMENTS DU JOUR li{
+  list-style: none;
+  padding:17px;
+  border: #cccccc solid 1px;
+  margin-bottom:5px;
+  background:#e6e6e6;
+}
+
+footer{
+  padding:20px;
+  margin-top:10px;
+  color:#ffffff;
+  background-color:#35424a;
+  text-align: center;
+}
+
+/* Media Queries */
+@media(max-width: 768px){
+  header #branding,
+  header nav,
+  header nav li,
+  #newsletter h1,
+  #newsletter form,
+  #boxes .box,
+  article#main-col,
+  aside#sidebar{
+    float:none;
+    text-align:center;
+    width:100%;
+  }
+
+  header{
+    padding-bottom:20px;
+  }
+
+  #informatique h1{
+    margin-top:40px;
+  }
 <header>
     <div class="container">
         <div id="branding">
@@ -28,7 +160,7 @@
         </nav>
       </div>
     </header>
-https://user-images.githubusercontent.com/112639464/214148050-e60ad410-4170-44bb-b3c9-1452c5d4b420.jpg
+
 <section id="informatique">
       <div class="container">
         <h1>BIENVENUE SUR  LE BLOC DES MATHÉMATIQUES</h1>
