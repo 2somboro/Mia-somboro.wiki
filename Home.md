@@ -1,4 +1,4 @@
-Welcome to <!DOCTYPE html>
+![Informatique](Informatique.jpg) <!DOCTYPE html>
 <html>
 <head>
     <meta charset="UTF-8">
