@@ -13,8 +13,8 @@
    <link rel="stylesheet" href="style.css"/>
       </head>
  <body >
-body{
-  font: 13px/1.5 Arial, Helvetica,sans-serif;
+<Style>
+ { font: 13px/1.5 Arial, Helvetica,sans-serif;
   padding:0;
   margin:0;
   background-color:#35424a;
@@ -145,6 +145,7 @@ footer{
   #informatique h1{
     margin-top:40px;
   }
+</Style>
 <header>
     <div class="container">
         <div id="branding">
